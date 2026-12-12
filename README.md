@@ -15,3 +15,6 @@ This is a Kotlin Multiplatform project targeting Android, iOS, Desktop.
 
 
 Learn more about [Kotlin Multiplatform](https://www.jetbrains.com/help/kotlin-multiplatform-dev/get-started.html)…
+## Unfinished work
+
+Uncommitted local changes were pushed to branch `wip/local-changes` on 2026-12-12. A local stash was pushed to branch `wip/stash`.
