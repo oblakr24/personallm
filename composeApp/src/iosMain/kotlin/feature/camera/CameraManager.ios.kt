@@ -68,7 +68,6 @@ private fun saveImage(image: UIImage): String {
 
     val fileName = "captured_${randomUUID()}.jpg"
     val filePath = "$documentsDirectory/$fileName"
-    val fileURL = NSURL.fileURLWithPath(filePath)
 
     val imageData = UIImageJPEGRepresentation(image, 0.8)
 

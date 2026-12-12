@@ -13,7 +13,6 @@ import java.io.FileInputStream
 import java.io.FileOutputStream
 import java.net.URI
 
-
 actual class SharedImage(private val bitmap: android.graphics.Bitmap?, loc: ImageLocation) {
 
     actual fun toByteArray(): ByteArray? {

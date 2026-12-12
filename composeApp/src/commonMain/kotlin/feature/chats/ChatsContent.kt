@@ -16,13 +16,6 @@ import androidx.compose.material.Text
 import androidx.compose.material.icons.Icons
 import androidx.compose.material.icons.automirrored.filled.Sort
 import androidx.compose.material.icons.filled.Add
-import androidx.compose.material.icons.outlined.ArrowCircleUp
-import androidx.compose.material.icons.outlined.ArrowUpward
-import androidx.compose.material.icons.outlined.Cancel
-import androidx.compose.material.icons.outlined.ClearAll
-import androidx.compose.material.icons.outlined.CurtainsClosed
-import androidx.compose.material.icons.outlined.Edit
-import androidx.compose.material.icons.outlined.Expand
 import androidx.compose.material.icons.outlined.MoreVert
 import androidx.compose.material3.ExtendedFloatingActionButton
 import androidx.compose.material3.Icon
